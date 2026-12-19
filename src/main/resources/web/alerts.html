@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookVault Cloud | Alerts and Modals</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/common.js" defer></script>
+<script src="/js/alerts.js" defer></script>
+</head>
+<body>
+<header>
+    <a class="brand" id="home-link" href="/index.html"><span>BV</span> BookVault <small>Cloud</small></a>
+    <nav aria-label="Main navigation">
+        <a id="books-link" href="/books.html">Catalog</a>
+        <a id="profile-link" href="/profile.html">My collection</a>
+        <a id="alerts-link" href="/alerts.html">UI lab</a>
+        <a id="register-link" href="/register.html">Register</a>
+        <a id="login-link" href="/login.html">Sign in</a>
+        <button id="logout" type="button" hidden>Sign out</button>
+    </nav>
+</header>
+<main>
+    <h1>UI interaction lab</h1>
+    <section class="panel">
+        <h2>Native alert</h2>
+        <button id="show-alert" type="button">Show alert</button>
+        <h2>Modal dialog</h2>
+        <button id="show-modal" type="button">Open modal</button>
+        <p id="lab-result" role="status"></p>
+    </section>
+    <dialog id="lab-modal">
+        <h2>BookVault notice</h2>
+        <p>Catalog review complete.</p>
+        <button id="close-modal" type="button">Close</button>
+    </dialog>
+</main>
+<footer>BookVault Cloud · Local testing application</footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookVault Cloud | Book Details</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/common.js" defer></script>
+<script src="/js/book-details.js" defer></script>
+</head>
+<body>
+<header>
+    <a class="brand" id="home-link" href="/index.html"><span>BV</span> BookVault <small>Cloud</small></a>
+    <nav aria-label="Main navigation">
+        <a id="books-link" href="/books.html">Catalog</a>
+        <a id="profile-link" href="/profile.html">My collection</a>
+        <a id="alerts-link" href="/alerts.html">UI lab</a>
+        <a id="register-link" href="/register.html">Register</a>
+        <a id="login-link" href="/login.html">Sign in</a>
+        <button id="logout" type="button" hidden>Sign out</button>
+    </nav>
+</header>
+<main>
+    <a href="/books.html">← Back to catalog</a>
+    <p id="message" class="message" role="status"></p>
+    <section id="details-card" class="panel" hidden>
+        <h1 id="book-title"></h1>
+        <dl>
+            <dt>Author</dt><dd id="book-author"></dd>
+            <dt>ISBN</dt><dd id="book-isbn"></dd>
+            <dt>Publisher</dt><dd id="book-publisher"></dd>
+            <dt>Price</dt><dd id="book-price"></dd>
+            <dt>Available stock</dt><dd id="book-stock"></dd>
+        </dl>
+        <button id="add-book" type="button">Add to collection</button>
+    </section>
+</main>
+<footer>BookVault Cloud · Local testing application</footer>
+</body>
+</html>

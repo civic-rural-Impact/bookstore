@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookVault Cloud | My Collection</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/common.js" defer></script>
+<script src="/js/profile.js" defer></script>
+</head>
+<body>
+<header>
+    <a class="brand" id="home-link" href="/index.html"><span>BV</span> BookVault <small>Cloud</small></a>
+    <nav aria-label="Main navigation">
+        <a id="books-link" href="/books.html">Catalog</a>
+        <a id="profile-link" href="/profile.html">My collection</a>
+        <a id="alerts-link" href="/alerts.html">UI lab</a>
+        <a id="register-link" href="/register.html">Register</a>
+        <a id="login-link" href="/login.html">Sign in</a>
+        <button id="logout" type="button" hidden>Sign out</button>
+    </nav>
+</header>
+<main>
+    <h1>My collection</h1>
+    <p class="message" id="message" role="status"></p>
+    <section class="panel" id="collection-content" hidden>
+        <p id="profile-user"></p>
+        <a id="browse-link" class="button" href="/books.html">Browse catalog</a>
+        <p id="collection-count"></p>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Title</th><th>ISBN</th><th>Action</th></tr></thead>
+                <tbody id="collection-rows"></tbody>
+            </table>
+        </div>
+        <p id="empty-collection" hidden>Your collection is empty.</p>
+    </section>
+    <dialog id="delete-dialog">
+        <h2>Remove book?</h2>
+        <p>This removes the book from your collection.</p>
+        <button id="confirm-delete" type="button" class="danger">Remove book</button>
+        <button id="cancel-delete" type="button" class="secondary">Cancel</button>
+    </dialog>
+</main>
+<footer>BookVault Cloud · Local testing application</footer>
+</body>
+</html>
