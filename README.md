@@ -2,6 +2,32 @@
 
 Seven individual HTML pages, Java backend, Java Selenium, TestNG and Page Object Model. Additional modules: Cucumber BDD, REST Assured, Postman, JMeter, Java ETL/SQLite JDBC, SQL/DB validation and Jenkins CI/CD with an Agile plan. No Python/PyTest or Playwright. The application is an original local training app based on BookVault requirements; it is not the public DemoQA service.
 
+
+## Latest reported automation result
+
+| Suite | Total | Passed | Failed | Skipped | Pass rate |
+|---|---:|---:|---:|---:|---:|
+| Default Suite — SequentialUiTest | 11 | 11 | 0 | 0 | 100% |
+
+```text
+Default Suite
+Total tests run: 11, Passes: 11, Failures: 0, Skips: 0
+===============================================
+
+Process finished with exit code 0
+```
+
+The result above is from the user's TestNG console output. The default sequential run verifies one registration, one login, catalog browsing/search, adding/removing a book, alerts/modals and logout. The two configuration methods, setUp and tearDown, are not counted in the 11 tests. No results were supplied for the separate regression, BDD, API, ETL, hybrid, JMeter, Postman or Jenkins runs.
+
+## Capstone documentation
+
+Place these three files in the root of the project (beside pom.xml), replacing the old README with this one:
+
+- [Fixed HTML QA report](BookVault_Static_QA_Report.html) — open directly in Chrome; results are already embedded, with no XML import step.
+- [Word test documentation](BookVault_Static_Test_Documentation.docx) — one-page plan, 11 scenarios, 34 detailed cases, supplied UI execution results, and seven application page previews.
+
+The visual previews are source-based renders rather than actual Chrome screenshots. For formal run evidence, capture screenshots from your live browser and IntelliJ's TestNG results.
+
 ## 1. Start the website
 1. Extract the ZIP and open the **BookVault_Sequential_Java_QA** folder in IntelliJ IDEA (the folder containing pom.xml).
 2. Select a full JDK 17+ (JDK 23 is suitable). Reload Maven dependencies.
